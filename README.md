@@ -142,8 +142,8 @@ visitor@github:~$ cat ./trophies.log
 3. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
 4. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
 5. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-6. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `main`
-7. 🌱 Created branch `deploy-render` in [pulseNYC-Skywalkers/backend](https://github.com/pulseNYC-Skywalkers/backend)
+6. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
+7. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
 <!--END_SECTION:activity-->
 
 ---
