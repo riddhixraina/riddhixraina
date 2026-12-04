@@ -137,13 +137,13 @@ visitor@github:~$ cat ./trophies.log
 ## 🔔 𝙼𝚢 𝙻𝚊𝚝𝚎𝚜𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 
 <!--START_SECTION:activity-->
-1. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-2. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-3. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-4. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-5. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-6. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
-7. 🚀 Pushed to [riddhixraina/neetcode-submissions-riddhi](https://github.com/riddhixraina/neetcode-submissions-riddhi) `main`
+1. 🌱 Created branch `step-23-runs-to-do` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
+2. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-23-runs-to-do`
+3. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-24-attack-sweeps`
+4. 🌱 Created branch `step-22-e8-answer-mode` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
+5. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-17-verifier-judge`
+6. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-23-runs-to-do`
+7. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-24-attack-sweeps`
 <!--END_SECTION:activity-->
 
 ---
