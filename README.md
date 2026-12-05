@@ -137,13 +137,13 @@ visitor@github:~$ cat ./trophies.log
 ## 🔔 𝙼𝚢 𝙻𝚊𝚝𝚎𝚜𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 
 <!--START_SECTION:activity-->
-1. 🌱 Created branch `step-23-runs-to-do` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
-2. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-23-runs-to-do`
-3. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-24-attack-sweeps`
-4. 🌱 Created branch `step-22-e8-answer-mode` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
-5. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-17-verifier-judge`
-6. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-23-runs-to-do`
-7. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-24-attack-sweeps`
+1. 🌱 Created branch `step-24-attack-sweeps` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
+2. 🌱 Created branch `step-23-runs-to-do` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
+3. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-23-runs-to-do`
+4. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-24-attack-sweeps`
+5. 🌱 Created branch `step-22-e8-answer-mode` in [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche)
+6. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-17-verifier-judge`
+7. 🚀 Pushed to [RohanBhalla/cart-blanche](https://github.com/RohanBhalla/cart-blanche) `step-23-runs-to-do`
 <!--END_SECTION:activity-->
 
 ---
