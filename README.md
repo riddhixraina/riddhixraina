@@ -137,13 +137,13 @@ visitor@github:~$ cat ./trophies.log
 ## 🔔 𝙼𝚢 𝙻𝚊𝚝𝚎𝚜𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 
 <!--START_SECTION:activity-->
-1. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `main`
-2. 🚀 Pushed to [BILT-Skywalkers/.github](https://github.com/BILT-Skywalkers/.github) `main`
-3. 🚀 Pushed to [BILT-Skywalkers/pod-ios](https://github.com/BILT-Skywalkers/pod-ios) `main`
-4. 🌱 Created branch `savings-once` in [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend)
-5. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `main`
-6. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `brand-bag`
-7. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `new-screens`
+1. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
+2. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
+3. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
+4. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `main`
+5. 🚀 Pushed to [BILT-Skywalkers/.github](https://github.com/BILT-Skywalkers/.github) `main`
+6. 🚀 Pushed to [BILT-Skywalkers/pod-ios](https://github.com/BILT-Skywalkers/pod-ios) `main`
+7. 🌱 Created branch `savings-once` in [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend)
 <!--END_SECTION:activity-->
 
 ---
