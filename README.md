@@ -141,9 +141,9 @@ visitor@github:~$ cat ./trophies.log
 2. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
 3. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
 4. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
-5. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `main`
-6. 🚀 Pushed to [BILT-Skywalkers/.github](https://github.com/BILT-Skywalkers/.github) `main`
-7. 🚀 Pushed to [BILT-Skywalkers/pod-ios](https://github.com/BILT-Skywalkers/pod-ios) `main`
+5. 🚀 Pushed to [riddhixraina/riddhixraina.github.io](https://github.com/riddhixraina/riddhixraina.github.io) `main`
+6. 🚀 Pushed to [BILT-Skywalkers/pod-backend](https://github.com/BILT-Skywalkers/pod-backend) `main`
+7. 🚀 Pushed to [BILT-Skywalkers/.github](https://github.com/BILT-Skywalkers/.github) `main`
 <!--END_SECTION:activity-->
 
 ---
